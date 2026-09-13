@@ -15,10 +15,13 @@ return {
 				if vim.bo[args.buf].buftype ~= "" then
 					return
 				end
-				local lang = vim.treesitter.language.get_lang(args.match)
-				if not lang then
+				local lang = vim.treesitter.language.get_lang(args.match) or args.match
+				local parsers = require("nvim-treesitter.parsers")
+
+				if not parsers[lang] then
 					return
 				end
+
 				require("nvim-treesitter").install({ lang })
 				vim.treesitter.start()
 			end,

@@ -1,4 +1,4 @@
-vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
+vim.keymap.set("n", "<leader>pv", vim.cmd.Oil)
 vim.keymap.set("n", "<leader>vbg", vim.cmd.VimBeGood)
 
 vim.keymap.set("n", "<leader><leader>", function()
