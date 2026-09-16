@@ -16,14 +16,14 @@ return {
 					return
 				end
 				local lang = vim.treesitter.language.get_lang(args.match) or args.match
-				local parsers = require("nvim-treesitter.parsers")
 
-				if not parsers[lang] then
-					return
+				if vim.treesitter.language.add(lang) then
+					vim.treesitter.start()
+				else
+					pcall(function()
+						require("nvim-treesitter").install({ lang })
+					end)
 				end
-
-				require("nvim-treesitter").install({ lang })
-				vim.treesitter.start()
 			end,
 		})
 	end,

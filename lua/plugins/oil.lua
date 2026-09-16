@@ -12,6 +12,7 @@ return {
 		require("oil").setup({
 			default_file_explorer = true,
 			delete_to_trash = false,
+            skip_confirm_for_simple_edits = true,
 			lsp_file_methods = {
 				enabled = true,
 				autosave_changes = false,
