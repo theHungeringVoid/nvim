@@ -1,0 +1,6 @@
+# lazygit config, loaded via vim.g.lazygit_config_file_path in
+# lua/plugins/lazygit.lua. Note: this replaces lazygit's default config.yml
+# for instances launched from neovim, it does not layer on top of it.
+gui:
+  # Don't ask "press enter to return to lazygit" after `o`/`e`/`ctrl+t` exit.
+  promptToReturnFromSubprocess: false
