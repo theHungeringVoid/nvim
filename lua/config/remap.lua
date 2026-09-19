@@ -1,26 +1,33 @@
-vim.keymap.set("n", "<leader>pv", vim.cmd.Oil)
-vim.keymap.set("n", "<leader>vbg", vim.cmd.VimBeGood)
+vim.keymap.set('n', '<leader>pv', vim.cmd.Oil)
+vim.keymap.set('n', '<leader>vbg', vim.cmd.VimBeGood)
 
-vim.keymap.set("n", "<leader><leader>", function()
-	vim.cmd("so")
-end)
+vim.keymap.set('n', '<leader><leader>', '<cmd>so<cr>')
 
-vim.keymap.set("v", "J", ":m '>+1<CR>gv=gv")
-vim.keymap.set("v", "K", ":m '<-2<CR>gv=gv")
+vim.keymap.set('v', 'J', ":m '>+1<CR>gv=gv")
+vim.keymap.set('v', 'K', ":m '<-2<CR>gv=gv")
 
-vim.keymap.set("n", "<C-d>", "<C-d>zz")
-vim.keymap.set("n", "<C-u>", "<C-u>zz")
-vim.keymap.set("n", "n", "nzzzv")
-vim.keymap.set("n", "N", "Nzzzv")
+vim.keymap.set('n', '<C-d>', '<C-d>zz')
+vim.keymap.set('n', '<C-u>', '<C-u>zz')
+vim.keymap.set('n', 'n', 'nzzzv')
+vim.keymap.set('n', 'N', 'Nzzzv')
 
-vim.keymap.set("x", "<leader>p", '"_dP')
+vim.keymap.set('x', '<leader>p', '"_dP')
 
-vim.keymap.set("n", "<leader>y", '"+y')
-vim.keymap.set("v", "<leader>y", '"+y')
-vim.keymap.set("n", "<leader>Y", '"+Y')
+vim.keymap.set('n', '<leader>y', '"+y')
+vim.keymap.set('v', '<leader>y', '"+y')
+vim.keymap.set('n', '<leader>Y', '"+Y')
 
-vim.keymap.set("n", "<leader>d", '"_d')
-vim.keymap.set("v", "<leader>d", '"_d')
+vim.keymap.set('n', '<leader>d', '"_d')
+vim.keymap.set('v', '<leader>d', '"_d')
 
-vim.keymap.set("n", "<leader>w", "<C-w>")
-vim.keymap.set("n", "<leader>q", vim.cmd.q)
+vim.keymap.set('n', '<leader>w', ':w<cr>')
+vim.keymap.set('n', '<leader>q', ':q<cr>')
+vim.keymap.set('n', '<leader>Q', ':q!<cr>')
+
+vim.keymap.set('i', 'jk', '<esc>')
+
+vim.keymap.set('v', "<leader>'", "c''<Esc>P")
+vim.keymap.set('v', '<leader>"', 'c""<Esc>P')
+vim.keymap.set('v', '<leader>[', 'c[]<Esc>P')
+vim.keymap.set('v', '<leader>{', 'c{}<Esc>P')
+
