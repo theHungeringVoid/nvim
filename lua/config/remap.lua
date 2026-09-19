@@ -30,4 +30,5 @@ vim.keymap.set('v', "<leader>'", "c''<Esc>P")
 vim.keymap.set('v', '<leader>"', 'c""<Esc>P')
 vim.keymap.set('v', '<leader>[', 'c[]<Esc>P')
 vim.keymap.set('v', '<leader>{', 'c{}<Esc>P')
+vim.keymap.set('v', '<leader>(', 'c()<Esc>P')
 
