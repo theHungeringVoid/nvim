@@ -8,6 +8,7 @@ return {
 				lsp_format = 'fallback',
 			},
 			formatters_by_ft = {
+				rust = { 'rustfmt' },
 				c = { 'clang-format' },
 				cpp = { 'clang-format' },
 				lua = { 'stylua' },
