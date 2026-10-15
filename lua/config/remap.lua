@@ -1,5 +1,5 @@
 vim.keymap.set('n', '<leader>pv', vim.cmd.Oil)
-vim.keymap.set('n', '<leader>vbg', vim.cmd.VimBeGood)
+vim.keymap.set('n', '<leader>vg', vim.cmd.VimBeGood)
 
 vim.keymap.set('n', '<leader><leader>', '<cmd>so<cr>')
 
@@ -21,8 +21,7 @@ vim.keymap.set('n', '<leader>d', '"_d')
 vim.keymap.set('v', '<leader>d', '"_d')
 
 vim.keymap.set('n', '<leader>w', ':w<cr>')
-vim.keymap.set('n', '<leader>q', ':q<cr>')
-vim.keymap.set('n', '<leader>Q', ':q!<cr>')
+
 
 vim.keymap.set('i', 'jk', '<esc>')
 
