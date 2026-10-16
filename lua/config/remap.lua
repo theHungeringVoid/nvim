@@ -20,9 +20,6 @@ vim.keymap.set('n', '<leader>Y', '"+Y')
 vim.keymap.set('n', '<leader>d', '"_d')
 vim.keymap.set('v', '<leader>d', '"_d')
 
-vim.keymap.set('n', '<leader>w', ':w<cr>')
-
-
 vim.keymap.set('i', 'jk', '<esc>')
 
 vim.keymap.set('v', "<leader>'", "c''<Esc>P")
@@ -30,4 +27,3 @@ vim.keymap.set('v', '<leader>"', 'c""<Esc>P')
 vim.keymap.set('v', '<leader>[', 'c[]<Esc>P')
 vim.keymap.set('v', '<leader>{', 'c{}<Esc>P')
 vim.keymap.set('v', '<leader>(', 'c()<Esc>P')
-
