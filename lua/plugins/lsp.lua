@@ -12,6 +12,7 @@ return {
 		'L3MON4D3/LuaSnip',
 		'saadparwaiz1/cmp_luasnip',
 		'j-hui/fidget.nvim',
+		'nvim-telescope/telescope.nvim',
 	},
 
 	config = function()
@@ -38,6 +39,7 @@ return {
 		)
 		require('fidget').setup({})
 		require('mason').setup({})
+        require('telescope.builtin').lsp_definitions()
 		require('mason-lspconfig').setup({
 			ensure_installed = {
 				'lua_ls',
